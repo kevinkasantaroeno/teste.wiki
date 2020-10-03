@@ -1,2 +1,0 @@
-# Guia de utilização da ferramenta Git Guia de utilização da ferramenta Git Guia de utilização da ferramenta Git Guia de utilização da ferramenta Git
-# Guia de utilização da ferramenta Git Guia de utilização da ferramenta Git Guia de utilização da ferramenta Git Guia de utilização da ferramenta Git![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FGit&psig=AOvVaw2bWQ3q8UdNYQQv8U_F3OG4&ust=1601769969646000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJChp6KQl-wCFQAAAAAdAAAAABAD)# 
